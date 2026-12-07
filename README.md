@@ -56,9 +56,6 @@ I'm interested in the intersection of technology, design, creativity, and produc
   </a>
 </p>
 
-<p align="center">
-  <i>Building, learning, and growing one commit at a time.</i>
-</p>
 
 
   
