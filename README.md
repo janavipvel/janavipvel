@@ -48,10 +48,10 @@ I'm interested in the intersection of technology, design, creativity, and produc
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=janavipvel&layout=compact&theme=tokyonight&title_color=b78ed2&icon_color=b78ed2&hide_border=true&bg_color=00000000&langs_count=8" alt="Most Used Languages" />
 </p>
 
-### Contribution Graph
+### 3D Contribution Graph
 
 <p align="center">
-  <a href="https://github.com/janavipvel">
-    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=janavipvel&bg_color=00000000&color=b78ed2&line=b78ed2&point=c9d1d9&area=true&hide_border=true" alt="Janavi's GitHub Contribution Graph" />
-  </a>
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" 
+       alt="3D GitHub Contribution Graph" 
+       width="100%" />
 </p>
