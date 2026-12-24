@@ -1,96 +1,57 @@
 
-<!-- ═══════════════ HEADER ═══════════════ -->
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:17151D,50:30243D,100:17151D&height=150&section=header&text=Janavi%20Paranivel&fontSize=48&fontColor=C5A6E8&fontAlignY=50&animation=fadeIn" width="100%" />
+  <a href="https://github.com/janavipvel">
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=b78ed2&fontSize=54&height=90&width=602&text=Janavi%20Paranivel" alt="Janavi Paranivel" />
+  </a>
 </p>
 
-<p align="center">
-  <b>Computer Science Engineer | AI & Machine Learning</b>
-  <br/>
-  <i>Building ideas into intelligent experiences.</i>
+### About Me
+
+Hey! I'm Janavi, a pre-final year Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning.
+
+I'm interested in the intersection of technology, design, creativity, and product management. I enjoy learning, experimenting with new technologies, and turning ideas into things that work.
+
+### Tech Stack
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=B78ED2&center=true&vCenter=true&width=600&lines=Exploring+Artificial+Intelligence;Building+with+code+and+creativity;Learning+%7C+Experimenting+%7C+Creating" />
-</p>
+### Connect With Me
 
----
-
-## About Me
-
-Hey! I'm **Janavi**, a pre-final year Computer Science Engineering student specializing in Artificial Intelligence and Machine Learning.
-
-I'm interested in the intersection of technology, design, creativity, and product management.
-
-I enjoy learning new technologies, experimenting with ideas, and building things that solve real problems.
-
-- Currently exploring AI and Machine Learning.
-- Interested in software development and product design.
-- Always curious about emerging technologies.
-- Focused on learning by building.
-
----
-
-## Tech Stack
-
-**Languages**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js&theme=dark" />
-</p>
-
-**Web Development & Database**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,nodejs,mysql&theme=dark" />
-</p>
-
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=janavipvel&show_icons=true&theme=tokyonight&title_color=B78ED2&icon_color=B78ED2&text_color=C9D1D9&bg_color=17151D&hide_border=true&count_private=true" />
-  <img width="49%" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=janavipvel&layout=compact&theme=tokyonight&title_color=B78ED2&text_color=C9D1D9&bg_color=17151D&hide_border=true&langs_count=8" />
-</p>
-
----
-
-## 3D Contribution Landscape
-
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub Contributions" />
-</p>
-
----
-
-## Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=janavipvel&bg_color=17151D&color=B78ED2&line=9B72BD&point=C9B2E5&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
-</p>
-
----
-
-## Connect With Me
-
-<p align="center">
+<p align="left">
   <a href="https://www.linkedin.com/in/janavi-paranivel-7a37b5348/">
-    <img src="https://img.shields.io/badge/LinkedIn-30243D?style=for-the-badge&logo=linkedin&logoColor=C5A6E8" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/janavi.0208/">
-    <img src="https://img.shields.io/badge/Instagram-30243D?style=for-the-badge&logo=instagram&logoColor=C5A6E8" />
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
   <a href="mailto:janavipvel@gmail.com">
-    <img src="https://img.shields.io/badge/Email-30243D?style=for-the-badge&logo=gmail&logoColor=C5A6E8" />
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
----
+### GitHub Stats
 
 <p align="center">
-  <i>Thanks for visiting my profile!</i>
-  <br/>
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:17151D,50:49365C,100:17151D&height=65&section=footer" width="100%" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=janavipvel&show_icons=true&theme=tokyonight&title_color=b78ed2&icon_color=b78ed2&hide_border=true&bg_color=00000000&count_private=true" alt="Janavi's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=janavipvel&layout=compact&theme=tokyonight&title_color=b78ed2&icon_color=b78ed2&hide_border=true&bg_color=00000000&langs_count=8" alt="Most Used Languages" />
+</p>
+
+### Contribution Graph
+
+<p align="center">
+  <a href="https://github.com/janavipvel">
+    <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=janavipvel&bg_color=00000000&color=b78ed2&line=b78ed2&point=c9d1d9&area=true&hide_border=true" alt="Janavi's GitHub Contribution Graph" />
+  </a>
 </p>
