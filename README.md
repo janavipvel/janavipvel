@@ -1,4 +1,5 @@
 
+
 <p align="center">
   <a href="https://github.com/janavipvel">
     <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=b78ed2&fontSize=54&height=90&width=602&text=Janavi%20Paranivel" alt="Janavi Paranivel" />
@@ -56,3 +57,4 @@ I'm interested in the intersection of technology, design, creativity, and produc
        alt="3D GitHub Contribution Graph" 
        width="100%" />
 </p>
+
